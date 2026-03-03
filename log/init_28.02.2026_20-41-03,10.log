@@ -1,0 +1,56 @@
+Stronicowanie nigdy nie u¿ywane.
+Pomiar czasu w³¹czony.
+========================================
+Aplication Commit Connection - INIT_DATABASE
+PostgreSQL
+Start init.sql
+========================================
+========== CREATE TABLES ===============
+========================================
+RUN schema_tables.sql
+========================================
+=====================
+CREATE COMMIT_USER TABLE
+DROP TABLE
+Czas: 9,300 ms
+CREATE TABLE
+Czas: 20,632 ms
+=====================
+CREATE COMMIT_CONNECTIONHDR TABLE
+DROP TABLE
+Czas: 4,969 ms
+CREATE TABLE
+Czas: 7,583 ms
+=====================
+CREATE COMMIT_CONNECTIONDTL TABLE
+DROP TABLE
+Czas: 4,793 ms
+CREATE TABLE
+Czas: 8,345 ms
+=====================
+CREATE COMMIT_CONNECTIONSESSION TABLE
+DROP TABLE
+Czas: 5,073 ms
+CREATE TABLE
+Czas: 7,806 ms
+========================================
+========== CREATE INIT INSERT ==========
+========================================
+RUN init_insert_commit_user.sql
+========================================
+INIT INSERT COMMIT_USER
+INSERT 0 8
+Czas: 3,095 ms
+========================================
+RUN init_insert_commit_connectionhdr.sql
+========================================
+INIT INSERT COMMIT_CONNECTIONHDR
+INSERT 0 11
+Czas: 1,210 ms
+========================================
+RUN init_insert_commit_connectiondtl.sql
+========================================
+INIT INSERT COMMIT_CONNECTIONDTL
+INSERT 0 17
+Czas: 1,358 ms
+DONE!
